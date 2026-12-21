@@ -1,0 +1,61 @@
+question,answer,category,source,document
+What is the best time to irrigate wheat crop?,"Irrigate wheat at crown root initiation (20-25 days after sowing), tillering, jointing, flowering and grain filling stages for best yield.",irrigation,knowledge_base.csv,"Q: What is the best time to irrigate wheat crop?
+A: Irrigate wheat at crown root initiation (20-25 days after sowing), tillering, jointing, flowering and grain filling stages for best yield."
+How often should rice fields be irrigated?,Rice needs continuous shallow flooding of 2-5 cm during vegetative growth and can be given intermittent irrigation during ripening stage.,irrigation,knowledge_base.csv,"Q: How often should rice fields be irrigated?
+A: Rice needs continuous shallow flooding of 2-5 cm during vegetative growth and can be given intermittent irrigation during ripening stage."
+What causes yellowing of leaves in tomato plants?,Yellowing can be caused by nitrogen deficiency overwatering root rot or early blight disease. Check soil moisture and leaf pattern to diagnose.,disease,knowledge_base.csv,"Q: What causes yellowing of leaves in tomato plants?
+A: Yellowing can be caused by nitrogen deficiency overwatering root rot or early blight disease. Check soil moisture and leaf pattern to diagnose."
+How do I control aphids on cotton?,Use neem oil spray (5ml per litre of water) or introduce ladybird beetles as a natural predator. For severe infestation use approved insecticides like imidacloprid.,pest_control,knowledge_base.csv,"Q: How do I control aphids on cotton?
+A: Use neem oil spray (5ml per litre of water) or introduce ladybird beetles as a natural predator. For severe infestation use approved insecticides like imidacloprid."
+What is the ideal soil pH for growing potatoes?,Potatoes grow best in slightly acidic soil with pH between 5.0 and 6.5.,soil,knowledge_base.csv,"Q: What is the ideal soil pH for growing potatoes?
+A: Potatoes grow best in slightly acidic soil with pH between 5.0 and 6.5."
+When should I apply nitrogen fertilizer to maize?,Apply nitrogen in three splits: 1/3 at sowing 1/3 at knee-high stage and 1/3 at tasseling for maximum maize yield.,fertilizer,knowledge_base.csv,"Q: When should I apply nitrogen fertilizer to maize?
+A: Apply nitrogen in three splits: 1/3 at sowing 1/3 at knee-high stage and 1/3 at tasseling for maximum maize yield."
+How do I identify late blight in potato?,Late blight shows dark water-soaked spots on leaves with a white fungal growth on the underside during humid weather. Apply copper-based fungicides immediately.,disease,knowledge_base.csv,"Q: How do I identify late blight in potato?
+A: Late blight shows dark water-soaked spots on leaves with a white fungal growth on the underside during humid weather. Apply copper-based fungicides immediately."
+What is crop rotation and why is it important?,Crop rotation is growing different crops in sequence on the same land to improve soil health reduce pest buildup and increase yield.,farming_practice,knowledge_base.csv,"Q: What is crop rotation and why is it important?
+A: Crop rotation is growing different crops in sequence on the same land to improve soil health reduce pest buildup and increase yield."
+How much water does sugarcane need per season?,Sugarcane requires around 1800-2500mm of water spread across the crop cycle depending on climate and soil type.,irrigation,knowledge_base.csv,"Q: How much water does sugarcane need per season?
+A: Sugarcane requires around 1800-2500mm of water spread across the crop cycle depending on climate and soil type."
+What is the recommended NPK ratio for rice?,"A general NPK ratio of 120:60:60 kg/ha (N:P:K) is recommended for high yielding rice varieties, adjusted based on soil testing.",fertilizer,knowledge_base.csv,"Q: What is the recommended NPK ratio for rice?
+A: A general NPK ratio of 120:60:60 kg/ha (N:P:K) is recommended for high yielding rice varieties, adjusted based on soil testing."
+How can I prevent fungal disease in groundnut?,Ensure proper drainage avoid waterlogging use certified disease-free seeds and apply fungicide like carbendazim if leaf spot appears.,disease,knowledge_base.csv,"Q: How can I prevent fungal disease in groundnut?
+A: Ensure proper drainage avoid waterlogging use certified disease-free seeds and apply fungicide like carbendazim if leaf spot appears."
+What is the best season to sow mustard in India?,Mustard is a rabi crop and is best sown between October and November.,farming_practice,knowledge_base.csv,"Q: What is the best season to sow mustard in India?
+A: Mustard is a rabi crop and is best sown between October and November."
+How do I control whiteflies in cotton?,Use yellow sticky traps neem-based sprays or approved insecticides like acetamiprid. Avoid excess nitrogen which attracts whiteflies.,pest_control,knowledge_base.csv,"Q: How do I control whiteflies in cotton?
+A: Use yellow sticky traps neem-based sprays or approved insecticides like acetamiprid. Avoid excess nitrogen which attracts whiteflies."
+What is the PM-KISAN scheme?,PM-KISAN provides income support of Rs 6000 per year to all landholding farmer families in three equal installments.,scheme,knowledge_base.csv,"Q: What is the PM-KISAN scheme?
+A: PM-KISAN provides income support of Rs 6000 per year to all landholding farmer families in three equal installments."
+Who is eligible for Pradhan Mantri Fasal Bima Yojana?,All farmers including sharecroppers and tenant farmers growing notified crops in notified areas are eligible for this crop insurance scheme.,scheme,knowledge_base.csv,"Q: Who is eligible for Pradhan Mantri Fasal Bima Yojana?
+A: All farmers including sharecroppers and tenant farmers growing notified crops in notified areas are eligible for this crop insurance scheme."
+What documents are needed for Kisan Credit Card?,Aadhaar card land ownership records passport size photograph and bank passbook are typically required for KCC application.,scheme,knowledge_base.csv,"Q: What documents are needed for Kisan Credit Card?
+A: Aadhaar card land ownership records passport size photograph and bank passbook are typically required for KCC application."
+How do I improve soil fertility naturally?,Use organic compost green manure crop rotation and avoid over-tilling to maintain soil microbial health and fertility.,soil,knowledge_base.csv,"Q: How do I improve soil fertility naturally?
+A: Use organic compost green manure crop rotation and avoid over-tilling to maintain soil microbial health and fertility."
+What is the ideal spacing for tomato planting?,Tomatoes should be planted with 45-60cm spacing between plants and 90cm between rows for good air circulation.,farming_practice,knowledge_base.csv,"Q: What is the ideal spacing for tomato planting?
+A: Tomatoes should be planted with 45-60cm spacing between plants and 90cm between rows for good air circulation."
+How do I detect nitrogen deficiency in crops?,"Nitrogen deficiency shows as yellowing starting from older lower leaves, stunted growth and thin stems.",soil,knowledge_base.csv,"Q: How do I detect nitrogen deficiency in crops?
+A: Nitrogen deficiency shows as yellowing starting from older lower leaves, stunted growth and thin stems."
+What is the best fertilizer for banana cultivation?,Bananas need high potassium; apply a ratio close to 6:2:12 (N:P:K) along with organic manure for best fruit yield.,fertilizer,knowledge_base.csv,"Q: What is the best fertilizer for banana cultivation?
+A: Bananas need high potassium; apply a ratio close to 6:2:12 (N:P:K) along with organic manure for best fruit yield."
+How can farmers protect crops from frost damage?,Light irrigation before frost nights smoke generation and covering young plants with straw can reduce frost damage.,farming_practice,knowledge_base.csv,"Q: How can farmers protect crops from frost damage?
+A: Light irrigation before frost nights smoke generation and covering young plants with straw can reduce frost damage."
+What are common symptoms of powdery mildew?,"White powdery spots on leaves and stems, leaf curling and stunted growth are common symptoms; apply sulfur-based fungicide.",disease,knowledge_base.csv,"Q: What are common symptoms of powdery mildew?
+A: White powdery spots on leaves and stems, leaf curling and stunted growth are common symptoms; apply sulfur-based fungicide."
+How much rainfall does cotton need?,Cotton grows best with 600-1200mm of well-distributed rainfall during the growing season.,irrigation,knowledge_base.csv,"Q: How much rainfall does cotton need?
+A: Cotton grows best with 600-1200mm of well-distributed rainfall during the growing season."
+What is the eligibility for Soil Health Card scheme?,All farmers who own or cultivate agricultural land are eligible to receive a free Soil Health Card every 2 years.,scheme,knowledge_base.csv,"Q: What is the eligibility for Soil Health Card scheme?
+A: All farmers who own or cultivate agricultural land are eligible to receive a free Soil Health Card every 2 years."
+How do I control stem borer in paddy?,"Use pheromone traps, release Trichogramma parasitoids, and avoid excess nitrogen. Chemical control with cartap hydrochloride can be used if needed.",pest_control,knowledge_base.csv,"Q: How do I control stem borer in paddy?
+A: Use pheromone traps, release Trichogramma parasitoids, and avoid excess nitrogen. Chemical control with cartap hydrochloride can be used if needed."
+What is intercropping and its benefits?,"Intercropping is growing two or more crops together, improving land use efficiency, pest control and providing a safety net against crop failure.",farming_practice,knowledge_base.csv,"Q: What is intercropping and its benefits?
+A: Intercropping is growing two or more crops together, improving land use efficiency, pest control and providing a safety net against crop failure."
+How can I identify potassium deficiency in plants?,Potassium deficiency causes yellowing and browning at leaf edges (leaf scorch) and weak stems.,soil,knowledge_base.csv,"Q: How can I identify potassium deficiency in plants?
+A: Potassium deficiency causes yellowing and browning at leaf edges (leaf scorch) and weak stems."
+What is the best irrigation method for water-scarce regions?,"Drip irrigation is the most water-efficient method, delivering water directly to the root zone and reducing wastage by up to 50%.",irrigation,knowledge_base.csv,"Q: What is the best irrigation method for water-scarce regions?
+A: Drip irrigation is the most water-efficient method, delivering water directly to the root zone and reducing wastage by up to 50%."
+How do I manage fruit fly in mango orchards?,"Use methyl eugenol traps, maintain orchard sanitation by removing fallen fruits, and spray neem-based bio-pesticide during flowering.",pest_control,knowledge_base.csv,"Q: How do I manage fruit fly in mango orchards?
+A: Use methyl eugenol traps, maintain orchard sanitation by removing fallen fruits, and spray neem-based bio-pesticide during flowering."
+What is the subsidy under PM Krishi Sinchai Yojana?,"The scheme provides subsidy for micro-irrigation systems like drip and sprinkler, covering up to 55% for small farmers.",scheme,knowledge_base.csv,"Q: What is the subsidy under PM Krishi Sinchai Yojana?
+A: The scheme provides subsidy for micro-irrigation systems like drip and sprinkler, covering up to 55% for small farmers."

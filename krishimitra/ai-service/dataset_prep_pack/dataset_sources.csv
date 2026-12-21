@@ -1,0 +1,9 @@
+crop,dataset,url,license_or_terms,notes
+Rice,ICAR Crop Disease and Insect-pest Image Dataset for Rice and Maize,https://aikosh.indiaai.gov.in/home/datasets/details/crop_disease_and_insect_pest_image_dataset_for_rice_and_maize.html,ICAR Data Use License,Healthy and multiple rice disease/pest classes described; inspect archive and license terms.
+Tomato,Tomato Leaf Disease Classification Dataset,https://data.mendeley.com/datasets/jttrv2w27r/1,CC BY 4.0,"2,995 images, seven classes including healthy; includes disease, pest and magnesium-deficiency labels."
+Banana,Multi-Crop Disease Dataset (Tamil Nadu),https://data.mendeley.com/datasets/6243z8r6t6/1,CC BY 4.0,"Banana and chilli among five crops; >23,000 images overall; YOLO annotations."
+Cotton,Cotton Leaf Image Dataset for Disease Classification,https://data.mendeley.com/datasets/t9hgvk2h9p/1,CC BY 4.0,"Original set: 1,373 images in five classes including healthy."
+Chilli,Multi-Crop Disease Dataset (Tamil Nadu),https://data.mendeley.com/datasets/6243z8r6t6/1,CC BY 4.0,Chilli among five crops; inspect YOLO class mapping and per-class counts.
+Brinjal,Preprocessed Brinjal Leaf Image Dataset (V2),https://data.mendeley.com/datasets/c39p3k87g2/2,Check repository terms,"850 raw originals: 400 healthy, 250 Phomopsis Blight, 200 Little Leaf; use raw only."
+Coconut,Coconut Tree Disease Dataset,https://data.mendeley.com/datasets/gh56wbsnj5/1,CC BY 4.0,"5,798 images in five disease classes; no healthy class listed."
+Sugarcane,Sugarcane Leaf Dataset,https://data.mendeley.com/datasets/355y629ynj/1,CC BY 4.0,"6,748 images across disease categories including dried and healthy leaves; download only needed classes."
